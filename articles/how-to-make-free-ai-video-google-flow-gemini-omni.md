@@ -69,4 +69,4 @@ And the bonus route: Omni Flash is free inside YouTube Shorts and the YouTube Cr
 
 Flow for the clips — Omni Flash or Veo Lite, drafted at 360p, finished at 720p. The four-part prompt. TTSMaker for the one free voice you may legally monetize. CapCut to assemble and caption. Disclosure on at upload. Spent in that order, fifty credits a day is a finished video every day, for zero dollars.
 
-Watch the full step-by-step tutorial on AutoTube Lab, and tell me: Omni or Veo Lite for your first clip? Want to see what Flow beat in my latest test? Watch the Pixverse re-test next — linked in the video.
+Watch the full step-by-step tutorial on AI For Free, and tell me: Omni or Veo Lite for your first clip? Want to see what Flow beat in my latest test? Watch the Pixverse re-test next — linked in the video.
