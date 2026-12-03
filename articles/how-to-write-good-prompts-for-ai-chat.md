@@ -4,8 +4,8 @@ slug: how-to-write-good-prompts-for-ai-chat
 category: AI Tools
 excerpt: "A good prompt is a clear instruction. Learn the five habits that turn vague AI answers into useful ones: be specific, give context, show an example, ask for a format, and improve the answer in steps."
 description: "A beginner's guide to writing better prompts for AI chat tools: five practical habits, with examples you can copy and try today."
-date: 2026-10-28
-status: draft
+date: 2026-12-03
+status: published
 ---
 
 # How to Write Good Prompts for AI Chat Tools
